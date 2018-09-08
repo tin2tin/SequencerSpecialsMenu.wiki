@@ -1,7 +1,4 @@
-This document is editable by all in order to make it a common database.
-Be careful while editing.
-
-# Addons
+# Blender VSE Addons
 
 ### Toolboxes :
 
