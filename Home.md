@@ -1,4 +1,4 @@
-# Blender VSE Addons
+# Addons
 
 ### Toolboxes :
 
@@ -32,24 +32,6 @@ Extra Sequencer Actions -  https://en.blender.org/index.php/Extensions:2.6/Py/Sc
 The Grandfather of all toolbox VSE addons. Download - https://developer.blender.org/F67964
 
 
-### Strip Editing:
-
-Cut Smash - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/cut_smash.py
-Cut, ripple, lift, remove and markers etc. 
-
-Cut Every # Frame - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/frame_every_other_cutter.py
-
-Lengthen and separate sequences - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/frame_spacer.py
-
-Frame Splitter - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/framesplitter.py
-
-Meta Strip Unpack & Repack -  https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/meta-unpack-repack.py
-
-Shuffle Strips - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/shuffle_strips.py
-
-Add, Delete & Edit Transitions - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/transitions.py
-
-
 ### Strip Effects :
 
 VSE Transform Tools updated by doakey3 - https://github.com/doakey3/VSE_Transform_Tools
@@ -60,7 +42,7 @@ About: https://wilecoyote2015.github.io/Blender_Addons/
 Natron Connect -  https://github.com/wilecoyote2015/Blender_Addons/blob/master/Natronizer_1_2.py 
 About: https://wilecoyote2015.github.io/Blender_Addons/
 
-Mask o’ Matic - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/maskomatic.py
+Mask O’Matic - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/maskomatic.py
 Set up a basic mask and mask modifier for a single sequence editor strip.
 
 Motion Blur - https://www.dropbox.com/s/9dt73jefvur4osc/MBlur2.py?dl=0
@@ -76,6 +58,34 @@ Adjusting image ratio / pans / zooms
 Lut(Node Editor) -  https://github.com/wilecoyote2015/Blender_Addons/blob/master/LUT_0_9.py
 
 Auto Color - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/auto_color.py
+	Adjust lift/gamma/gain across multiple strips
+
+Roundtrip Strip - https://github.com/Joeboy/blender-addons/blob/master/open_strip_source.py
+Open a VSE strip's source audio/video in an external editor.
+
+
+### Strip Editing:
+
+Cut Smash - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/cut_smash.py
+Cut, ripple, lift, remove and markers etc. 
+
+Cut Every # Frame - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/frame_every_other_cutter.py
+Cut a sequence into framecount groups and remove every nth group.
+
+Lengthen and separate sequences - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/frame_spacer.py
+Move selected sequences apart, lengthening them and leaving a gap.
+
+Frame Splitter - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/framesplitter.py
+Cut one sequence into one lengthened, separated sequence per frame. Made for manual frame-by-frame animation.
+
+Meta Strip Unpack & Repack -  https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/meta-unpack-repack.py
+Separate metastrip, add new strips or perform ops, then pack metastrip.
+
+Shuffle Strips - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/shuffle_strips.py
+Reorder selected strips. Intended to give random variation to cycled sequences.
+
+Add, Delete & Edit Transitions - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/transitions.py
+Add and manage fade, scale, slide, rotate in/out transitions through transform strips.
 
 
 ### Generate :
@@ -125,14 +135,19 @@ VSE to Node Editor? - https://github.com/Simon-L/Blender-s-VSE-experiments
 Batch Import & Add Crossfades - https://github.com/sambler/myblendercontrib/blob/master/VSEC.py 
 
 Image Import - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/pretty_img.py
-Respecting transparency and proportions.
+Load properly scaled image strip respecting transparency and proportions.
 
 
 ### Audio :
 
+Sync Audio - https://github.com/Joeboy/blender-addons/tree/master/syncaudio
+For syncing external audio with your crappy camera audio.
+
 Auto Volume - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/auto_volume.py
+	Adjust volumes to fixed value for multiple sequences. 
 
 Mass Volume - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/mass_volume.py
+	Use master volume to multiply volumes across sequences.
 
 
 ### Properties : 
@@ -151,6 +166,7 @@ Audio Proxy - https://github.com/AkBKukU/blenderAudioProxy
 
 VSE Camera Switching in 3D View(2.79) - https://github.com/tin2tin/PrevizCameraTools
 Tutorial - https://www.youtube.com/watch?v=b4eQrns5KpQ
+
 
 ### Organize :
 
@@ -171,6 +187,10 @@ Channel Colors - https://github.com/venomgfx/addonitos/blob/master/space_sequenc
 
 Toogle Modifiers On/Off - https://github.com/TheDuckCow/Blender-Render-Match-VSE-Strips
 
+Mute Modifiers - https://github.com/Joeboy/blender-addons/blob/master/mute_strip_modifiers.py
+Mute / unmute all VSE strip modifiers. Useful if modifiers are slowing down video previewing.
+
+
 
 ### Shortcut Keys:
 
@@ -185,3 +205,12 @@ Sequencer Manual - https://docs.blender.org/manual/en/dev/editors/vse/sequencer/
 Video Editing Basics - https://github.com/fggo/blender
 
 Sequencer Manual(Old?) - https://github.com/lab1092/blender-manual_ja/tree/master/manual/editors/sequencer
+
+Dev:Source/Sequencer - https://en.blender.org/index.php/Dev:Source/Sequencer
+
+
+
+
+
+
+
