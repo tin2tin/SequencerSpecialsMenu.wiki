@@ -36,7 +36,7 @@ The Grandfather of all toolbox VSE addons. Download - https://developer.blender.
 
 VSE Transform Tools updated by doakey3 - https://github.com/doakey3/VSE_Transform_Tools
 
-Edit Strip With Compositor - https://github.com/wilecoyote2015/Blender_Addons/blob/master/sequencer_edit_strip_with_compositor_014.py 
+Edit Strip With Compositor - https://github.com/wilecoyote2015/Blender_Addons/blob/master/sequencer_edit_strip_with_compositor_014.py
 About: https://wilecoyote2015.github.io/Blender_Addons/
 
 Natron Connect -  https://github.com/wilecoyote2015/Blender_Addons/blob/master/Natronizer_1_2.py 
@@ -62,6 +62,8 @@ Auto Color - https://github.com/Botmasher/blender-vse-customizations/blob/master
 
 Roundtrip Strip - https://github.com/Joeboy/blender-addons/blob/master/open_strip_source.py
 Open a VSE strip's source audio/video in an external editor.
+
+Loop Strip - https://github.com/mutantbob/blender-vse-loop/blob/master/vse-loop.py
 
 
 ### Strip Editing:
@@ -152,7 +154,9 @@ Mass Volume - https://github.com/Botmasher/blender-vse-customizations/blob/maste
 
 ### Properties : 
 
-Cinematic Aspect Ratios: https://github.com/johnroper100/CinematicAspectRatios
+Extract Media Info data - https://github.com/tin2tin/MediaInfoExtractor/wiki/MediaInfoExtractor
+
+Cinematic Aspect Ratios - https://github.com/johnroper100/CinematicAspectRatios
 
 
 ### Proxy:
@@ -167,6 +171,10 @@ Audio Proxy - https://github.com/AkBKukU/blenderAudioProxy
 VSE Camera Switching in 3D View(2.79) - https://github.com/tin2tin/PrevizCameraTools
 Tutorial - https://www.youtube.com/watch?v=b4eQrns5KpQ
 
+Camera Switcher and Bind to Marker - https://github.com/danthedeckie/camera-switcher
+
+Camera Markers to Scene Strips - https://github.com/tin2tin/Camera-Markers-to-Scene-Strips
+For converting bind-to-markers-cameras to VSE-scene-strips.
 
 ### Organize :
 
@@ -207,10 +215,3 @@ Video Editing Basics - https://github.com/fggo/blender
 Sequencer Manual(Old?) - https://github.com/lab1092/blender-manual_ja/tree/master/manual/editors/sequencer
 
 Dev:Source/Sequencer - https://en.blender.org/index.php/Dev:Source/Sequencer
-
-
-
-
-
-
-
