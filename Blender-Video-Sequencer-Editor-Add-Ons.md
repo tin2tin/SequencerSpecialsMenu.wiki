@@ -1,4 +1,4 @@
-# Addons
+# Add-ons
 
 ### Toolboxes :
 
@@ -34,13 +34,13 @@ The Grandfather of all toolbox VSE addons. Download - https://developer.blender.
 
 ### Strip Effects :
 
-VSE Transform Tools updated by doakey3 - https://github.com/doakey3/VSE_Transform_Tools
+VSE Transform Tools - https://github.com/doakey3/VSE_Transform_Tools
 
 Edit Strip With Compositor - https://github.com/wilecoyote2015/Blender_Addons/blob/master/sequencer_edit_strip_with_compositor_014.py
 About: https://wilecoyote2015.github.io/Blender_Addons/
 
 Natron Connect -  https://github.com/wilecoyote2015/Blender_Addons/blob/master/Natronizer_1_2.py 
-About: https://wilecoyote2015.github.io/Blender_Addons/
+Tutorial - https://wilecoyote2015.github.io/Blender_Addons/
 
 Mask O’Matic - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/maskomatic.py
 Set up a basic mask and mask modifier for a single sequence editor strip.
@@ -49,19 +49,22 @@ Motion Blur - https://www.dropbox.com/s/9dt73jefvur4osc/MBlur2.py?dl=0
 Tutorial - https://www.youtube.com/watch?v=JO_hvVb-pz4
 
 Echoes - https://blenderartists.org/t/vse-addon-eco/543088
+Layered and offset strips with opacity.
 
 Strip Alignment - https://github.com/sambler/myblendercontrib/blob/master/sequencer_alignment.py
+Align strips to edge of frame.
 
 Slideshow Scripts - https://blenderartists.org/t/vse-scripts-for-creating-slideshows-adjusting-image-ratio-pans-zooms/561159
-Adjusting image ratio / pans / zooms
+Adjust image ratio / pans / zooms.
 
-Lut(Node Editor) -  https://github.com/wilecoyote2015/Blender_Addons/blob/master/LUT_0_9.py
+LUT Curve Editor -  https://github.com/wilecoyote2015/Blender_Addons/blob/master/LUT_0_9.py
+For the Node Editor.
 
 Auto Color - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/auto_color.py
 	Adjust lift/gamma/gain across multiple strips
 
 Roundtrip Strip - https://github.com/Joeboy/blender-addons/blob/master/open_strip_source.py
-Open a VSE strip's source audio/video in an external editor.
+Open a VSE strip's source audio/video in an external editor like Audacity or Avidemux.
 
 Loop Strip - https://github.com/mutantbob/blender-vse-loop/blob/master/vse-loop.py
 
@@ -71,10 +74,10 @@ Loop Strip - https://github.com/mutantbob/blender-vse-loop/blob/master/vse-loop.
 Cut Smash - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/cut_smash.py
 Cut, ripple, lift, remove and markers etc. 
 
-Cut Every # Frame - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/frame_every_other_cutter.py
+Cut Every Nth Group - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/frame_every_other_cutter.py
 Cut a sequence into framecount groups and remove every nth group.
 
-Lengthen and separate sequences - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/frame_spacer.py
+Lengthen and Separate Sequences - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/frame_spacer.py
 Move selected sequences apart, lengthening them and leaving a gap.
 
 Frame Splitter - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/framesplitter.py
@@ -104,12 +107,29 @@ Generate static or animated titles (or CGs) using text, basic 3d objects, images
 Letterbox - https://github.com/mutantbob/blender-letterbox
 
 
-### Import & Export :
+### Render :
 
-Parallel Render Export - https://github.com/elmopl/ktba/blob/master/addons/parallel_render.py
+Multithreaded Export Render - https://github.com/elmopl/ktba/blob/master/addons/parallel_render.py
 Tutorial: https://github.com/elmopl/ktba/wiki/Addons
 
+
+### Import :
+
+Import & Export of Animated GIF - https://github.com/doakey3/Bligify
+
+Import Images - https://github.com/Botmasher/blender-vse-pretty-img
+Load properly scaled image strip respecting transparency and proportions.
+
+Import Subtitles(.srt files) - https://github.com/doakey3/Subsimport
+
+Import From Freesound Audio Library - https://github.com/iwkse/freesound
+
+Import File Batch & Add Crossfades - https://github.com/sambler/myblendercontrib/blob/master/VSEC.py 
+
 Import EDL - https://en.blender.org/index.php/Extensions:2.6/Py/Scripts/Import-Export/EDL_Import
+
+
+### Export :
 
 Export EDL - https://github.com/tin2tin/ExportEDL
 Video, audio and dissolves. Tutorial - https://www.youtube.com/watch?v=WdyMN9tQ21k
@@ -117,27 +137,19 @@ Video, audio and dissolves. Tutorial - https://www.youtube.com/watch?v=WdyMN9tQ2
 Export EDL - https://github.com/dfelinto/edl-exporter
 Only image sequences?
 
-Import & Export of Animated GIF - https://github.com/doakey3/Bligify
-
 Export to Ardour - http://blendervelvets.org/en/blue-velvet/
 
-Subsimport(.srt files) - https://github.com/doakey3/Subsimport
+Export VSE to Node Editor? - https://github.com/Simon-L/Blender-s-VSE-experiments
+(unfinished)
 
-Freesound Audio Library Import - https://github.com/iwkse/freesound
+
+### Export Selected:
 
 Export Selected Strips - https://github.com/sambler/myblendercontrib/blob/master/sequencer_tools/export_strips.py
 
 Export Selected Audio Strips - https://gist.github.com/Pullusb/c1a82f79bd3a47e77d1c9d53721975e5
 
-Export using Strip Properties  - https://github.com/TheDuckCow/Blender-Render-Match-VSE-Strips
-
-VSE to Node Editor? - https://github.com/Simon-L/Blender-s-VSE-experiments
-(unfinished)
-
-Batch Import & Add Crossfades - https://github.com/sambler/myblendercontrib/blob/master/VSEC.py 
-
-Image Import - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/pretty_img.py
-Load properly scaled image strip respecting transparency and proportions.
+Export Selected Frames - https://github.com/agapas/render-selected-frames/blob/master/render_selected_frames.py
 
 
 ### Audio :
@@ -154,7 +166,10 @@ Mass Volume - https://github.com/Botmasher/blender-vse-customizations/blob/maste
 
 ### Properties : 
 
-Extract Media Info data - https://github.com/tin2tin/MediaInfoExtractor/wiki/MediaInfoExtractor
+Use Resolution from Strip - https://github.com/TheDuckCow/Blender-Render-Match-VSE-Strips
+
+Extract MediaInfo data - https://github.com/tin2tin/MediaInfoExtractor/wiki/MediaInfoExtractor
+Tutorial - https://youtu.be/_ynfs3JkYTo
 
 Cinematic Aspect Ratios - https://github.com/johnroper100/CinematicAspectRatios
 
@@ -176,6 +191,7 @@ Camera Switcher and Bind to Marker - https://github.com/danthedeckie/camera-swit
 Camera Markers to Scene Strips - https://github.com/tin2tin/Camera-Markers-to-Scene-Strips
 For converting bind-to-markers-cameras to VSE-scene-strips.
 
+
 ### Organize :
 
 Find Strips by Name or Type - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/find_strips_name_type.py
@@ -184,26 +200,40 @@ Find and display relevant media sequence strips from the Blender VSE. Built to c
 
 ### Multicam :
 
-Multicam Tools: https://github.com/wilecoyote2015/Blender_Addons/blob/master/Multicam01.py
+Multicam Tools - https://github.com/wilecoyote2015/Blender_Addons/blob/master/Multicam01.py
 
 
 ### UI:
 
+Channel Tools - https://github.com/venomgfx/addonitos/blob/master/space_sequencer_channel_tools.py
+Color, hide, mute, select, volume change entire channel.
+
 Center Image - https://github.com/johnroper100/vse_center_image
+Centers VSE preview.
 
-Channel Colors - https://github.com/venomgfx/addonitos/blob/master/space_sequencer_channel_tools.py
-
-Toogle Modifiers On/Off - https://github.com/TheDuckCow/Blender-Render-Match-VSE-Strips
+Toogle Strip Modifiers On/Off - https://github.com/TheDuckCow/Blender-Render-Match-VSE-Strips
 
 Mute Modifiers - https://github.com/Joeboy/blender-addons/blob/master/mute_strip_modifiers.py
 Mute / unmute all VSE strip modifiers. Useful if modifiers are slowing down video previewing.
 
+Display Active Image Strip’s Name - https://github.com/venomgfx/amaranth/blob/master/misc/sequencer_extra_info.py
+When seeking through an image sequence, display the active strips' file name
+for the current frame, and it's playhead.
+
+Current/end time - https://github.com/venomgfx/amaranth/blob/master/animation/timeline_extra_info.py
+Display current/end time as SMPTE on Timeline Header. 
+
+Final Resolution - https://github.com/venomgfx/amaranth/blob/master/render/final_resolution.py
+Displays a "Final Resolution" label in render settings.
 
 
 ### Shortcut Keys:
 
 Final Cut Pro & Premiere Pro - http://www.paulcaggegi.com/wp-content/uploads/2017/06/keyboard-shortcuts.zip
 http://www.paulcaggegi.com/video-editing-using-the-blender-vse/
+
+Jump X Frames - https://raw.githubusercontent.com/venomgfx/amaranth/master/animation/jump_frames.py
+Jump X Frames with Shift Up/Down in Timeline.
 
 
 # Manuals
