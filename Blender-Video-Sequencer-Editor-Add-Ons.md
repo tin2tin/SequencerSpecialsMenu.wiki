@@ -1,6 +1,9 @@
-# Add-ons
+This document is editable by all in order to make it a common database.
+Be careful while editing.
 
-### Toolboxes :
+Add-ons
+
+Toolboxes :
 
 Power Sequencer - https://github.com/GDquest/Blender-power-sequencer
 A comprehensive toolbox of strip editing functions. 
@@ -15,6 +18,9 @@ This script is designed to make Blender's VSE easier to use by implementing feat
 Easy-logging - http://easy-logging.net/
 De-rushing and tagging, 3 point editing, video editing by tags, share log and metadata, parametric video editing.
 
+Kino Raw Tools - https://github.com/kinoraw/kinoraw_tools
+Huge tool compilation with navigation, markers, in/out, strip info, modifier clean up, menus, proxy tools, audio tools(+audio meter), exif info, eco, random, glitch etc.
+
 ToolPlus - https://github.com/mkbreuer/ToolPlus/tree/master/2.79/Sets/toolplus_header_vse
 Set of buttons with icons for edit tools. Located in the VSE menu header. 
 Tutorial - https://www.youtube.com/watch?v=Hz2dCXEI9aU
@@ -25,14 +31,11 @@ Generate proxies, modified interface, shortcut keys, export to Ardour.
 Sun Tools - https://github.com/wilecoyote2015/Blender_Addons/blob/master/SunTools_1_2.py
 Movie Manager, view and trim clips before import, A/V import as metastrip, Sort files, proxy import, Trim Tools. Docs: https://wilecoyote2015.github.io/Blender_Addons/
 
-Kino Raw Tools - https://github.com/kinoraw/kinoraw_tools
-Tool compilation. Jumptocut, eco, audio and proxy tools.
-
 Extra Sequencer Actions -  https://en.blender.org/index.php/Extensions:2.6/Py/Scripts/Sequencer/Extra_Sequencer_Actions
 The Grandfather of all toolbox VSE addons. Download - https://developer.blender.org/F67964
 
 
-### Multithreaded Export :
+Multithreaded Export :
 
 Parallel Render - https://github.com/elmopl/ktba/blob/master/addons/parallel_render.py
 Using the UI, utilize all cores for as fast as possible export from VSE. Tutorial: https://github.com/elmopl/ktba/wiki/Addons
@@ -41,7 +44,7 @@ Blender Power Sequencer Render - https://gitlab.com/razcore/BPSRender
 Standalone command-line tool for multithreaded export.
 
 
-### Export :
+Export :
 
 Export EDL - https://github.com/tin2tin/ExportEDL
 Video, audio and dissolves. Tutorial - https://www.youtube.com/watch?v=WdyMN9tQ21k
@@ -59,7 +62,7 @@ Export Markers to Subtitles - https://gist.github.com/natecraddock/660c073da70c7
 Export & Import of Markers - https://github.com/sobotka/blender-io-timeline-markers
 
 
-### Export Selected:
+Export Selected:
 
 Export Selected Strips - https://github.com/sambler/myblendercontrib/blob/master/sequencer_tools/export_strips.py
 
@@ -68,9 +71,12 @@ Export Selected Audio Strips - https://gist.github.com/Pullusb/c1a82f79bd3a47e77
 Export Selected Frames - https://github.com/agapas/render-selected-frames/blob/master/render_selected_frames.py
 
 
-### Import :
+Import :
 
 Import & Export of Animated GIF - https://github.com/doakey3/Bligify
+
+Import & Export of Audacity Labels: https://blenderartists.org/t/audacity-labels-to-timeline-markers-script/576619/5
+For ex. Beat detection in Audacity and import in Blender.
 
 Import Images - https://github.com/Botmasher/blender-vse-pretty-img
 Load properly scaled image strip respecting transparency and proportions.
@@ -84,7 +90,7 @@ Import File Batch & Add Crossfades - https://github.com/sambler/myblendercontrib
 Import EDL - https://en.blender.org/index.php/Extensions:2.6/Py/Scripts/Import-Export/EDL_Import
 
 
-### Strip Effects :
+Strip Effects :
 
 VSE Transform Tools - https://github.com/doakey3/VSE_Transform_Tools
 
@@ -121,7 +127,7 @@ Open a VSE strip's source audio/video in an external editor like Audacity or Avi
 Loop Strip - https://github.com/mutantbob/blender-vse-loop/blob/master/vse-loop.py
 
 
-### Strip Editing:
+Strip Editing:
 
 Cut Smash - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/cut_smash.py
 Cut, ripple, lift, remove and markers etc. 
@@ -145,7 +151,7 @@ Add, Delete & Edit Transitions - https://github.com/Botmasher/blender-vse-custom
 Add and manage fade, scale, slide, rotate in/out transitions through transform strips.
 
 
-### Generate :
+Generate :
 
 Optical Lens Flare VSE - https://github.com/cgvirus/blender_optical_Lens_Flare-VSE-addon
 
@@ -159,7 +165,7 @@ Generate static or animated titles (or CGs) using text, basic 3d objects, images
 Letterbox - https://github.com/mutantbob/blender-letterbox
 
 
-### Audio :
+Audio :
 
 Sync Audio - https://github.com/Joeboy/blender-addons/tree/master/syncaudio
 For syncing external audio with your crappy camera audio.
@@ -171,7 +177,7 @@ Mass Volume - https://github.com/Botmasher/blender-vse-customizations/blob/maste
 	Use master volume to multiply volumes across sequences.
 
 
-### Properties : 
+Properties : 
 
 Use Resolution from Strip - https://github.com/TheDuckCow/Blender-Render-Match-VSE-Strips
 
@@ -181,17 +187,20 @@ Tutorial - https://youtu.be/_ynfs3JkYTo
 Cinematic Aspect Ratios - https://github.com/johnroper100/CinematicAspectRatios
 
 
-### Proxy:
+Proxy:
 
 Batch Proxy Properties - https://github.com/elmopl/ktba/blob/master/addons/batch_strip_properties.py
 
 Audio Proxy - https://github.com/AkBKukU/blenderAudioProxy
 
 
-### Scene Strips :
+Scene Strips :
 
 VSE Camera Switching in 3D View(2.79) - https://github.com/tin2tin/PrevizCameraTools
 Tutorial - https://www.youtube.com/watch?v=b4eQrns5KpQ
+
+Dynamic Slideshow - https://github.com/hapit/blender_addon_dynamic_slideshow
+Generate slideshow in 3D View and import to VSE. Docs - https://github.com/hapit/blender_addon_dynamic_slideshow/wiki/Documentation
 
 Camera Dolly and Crane rigs - https://github.com/sambler/myblenderaddons/blob/master/camera_dolly_crane_rigs.py
 
@@ -201,18 +210,18 @@ Camera Markers to Scene Strips - https://github.com/tin2tin/Camera-Markers-to-Sc
 For converting bind-to-markers-cameras to VSE-scene-strips.
 
 
-### Organize :
+Organize :
 
 Find Strips by Name or Type - https://github.com/Botmasher/blender-vse-customizations/blob/master/vse/find_strips_name_type.py
 Find and display relevant media sequence strips from the Blender VSE. Built to catalog assets and display them for copyright/fair use documentation.
 
 
-### Multicam :
+Multicam :
 
 Multicam Tools - https://github.com/wilecoyote2015/Blender_Addons/blob/master/Multicam01.py
 
 
-### UI:
+UI:
 
 Channel Tools - https://github.com/venomgfx/addonitos/blob/master/space_sequencer_channel_tools.py
 Color, hide, mute, select, volume change entire channel.
@@ -236,7 +245,7 @@ Final Resolution - https://github.com/venomgfx/amaranth/blob/master/render/final
 Displays a "Final Resolution" label in render settings.
 
 
-### Shortcut Keys:
+Shortcut Keys:
 
 Final Cut Pro & Premiere Pro - http://www.paulcaggegi.com/wp-content/uploads/2017/06/keyboard-shortcuts.zip
 http://www.paulcaggegi.com/video-editing-using-the-blender-vse/
@@ -245,7 +254,7 @@ Jump X Frames - https://raw.githubusercontent.com/venomgfx/amaranth/master/anima
 Jump X Frames with Shift Up/Down in Timeline.
 
 
-### Manuals
+Manuals
 
 Sequencer Manual - https://docs.blender.org/manual/en/dev/editors/vse/sequencer/index.html
 
@@ -254,8 +263,3 @@ Video Editing Basics - https://github.com/fggo/blender
 Sequencer Manual(Old?) - https://github.com/lab1092/blender-manual_ja/tree/master/manual/editors/sequencer
 
 Dev:Source/Sequencer - https://en.blender.org/index.php/Dev:Source/Sequencer
-
-
-### Source
-
-https://docs.google.com/document/d/1K7MM-JpcrRIclhXKHOpBHCpBVLq0KZ0W5BocKaEUu6o/edit
